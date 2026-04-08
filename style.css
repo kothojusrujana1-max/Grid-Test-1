@@ -1,0 +1,67 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.Grid-six{
+  
+display: grid;
+grid-template-columns: auto auto auto;
+grid-template-rows: auto auto;
+gap: 20px;
+row-gap: 30px;
+margin-bottom: 15px;
+margin-top: 20px;
+align-items: center;
+justify-content: center;
+
+
+}
+.card1{
+    width: 300px;
+    object-fit: cover;
+    background-color: black;
+    
+}
+.image{
+    width: 300px;
+    height: 200px;
+    background-color: black;
+}
+.card2{
+    width: 300px;
+     object-fit: cover;
+    background-color: black;
+    
+}
+.card3{
+    width: 300px;
+     object-fit: cover;
+    background-color: black;
+    
+}
+.card4{
+    width: 300px;
+     object-fit: cover;
+    background-color: black;
+    
+}
+.card5{
+    width: 300px;
+     object-fit: cover;
+    background-color: black;
+    
+}
+.card6{
+    width: 300px;
+     object-fit: cover;
+    background-color: black;
+    
+}
+@media (min-width:0px) and (max-width:500px) {
+    .Grid-six{
+        grid-template-columns: auto;
+    grid-template-rows: auto;
+    }
+}
